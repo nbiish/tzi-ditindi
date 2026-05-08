@@ -1,0 +1,11 @@
+# 3D model binaries (regenerate from .scad via `make stl`)
+stl_models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
